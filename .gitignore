@@ -3,3 +3,6 @@ node_modules/
 .DS_Store
 .env
 *.log
+
+# AI agent context (kept local only)
+CLAUDE.md

@@ -3,6 +3,4 @@
 # any pipe characters or Liquid-looking syntax in the Markdown.
 # Paths are relative to the project root, not the input directory.
 ./README.md
-./AGENTS.md
 ./CLAUDE.md
-./SESSION-SUMMARY.md
