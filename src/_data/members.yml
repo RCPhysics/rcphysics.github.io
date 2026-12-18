@@ -20,6 +20,17 @@ items:
       open-hardware bioengineering. PhD in Biophotonics from UC Irvine; NSF
       IGERT fellow.
 
+  - name: Helen Ibibom
+    role: Undergraduate Researcher
+    since: "2026"
+    initials: HI
+    photo: helen-ibibom.jpg
+    bio: >-
+      Junior in Engineering Technology (Manufacturing) at ETSU. Developing a
+      systematic approach to optimizing 3D printing with polypropylene.
+      Background in Mechanical Engineering, with experience in CNC machining,
+      fabrication, and process improvement.
+
 # -------------------------------------------------------------------------
 # Lab alumni — rendered on /lamb/ under "Lab alumni". Leave the list empty
 # (as below) to show the "will be listed here" placeholder. To add an alum,
