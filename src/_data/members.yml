@@ -20,6 +20,24 @@ items:
       open-hardware bioengineering. PhD in Biophotonics from UC Irvine; NSF
       IGERT fellow.
 
+  - name: Helen Ibibom
+    role: Undergraduate Researcher
+    since: "2026"
+    initials: HI
+    photo: helen-ibibom.jpg
+    bio: >-
+      Junior in Engineering Technology (Manufacturing) at ETSU. Developing a
+      systematic approach to optimizing 3D printing with polypropylene.
+      Background in Mechanical Engineering, with experience in CNC machining,
+      fabrication, and process improvement.
+
+  - name: Nora Martin
+    role: Undergraduate Researcher
+    since: ""
+    initials: NM
+    photo:
+    bio: ""
+
   - name: Emma Marie Wilson
     role: Undergraduate Researcher · Lab Manager
     since: "2026"
@@ -31,16 +49,23 @@ items:
       biology, and genetic engineering, with a focus on biotechnology for
       healthcare and agriculture.
 
-  - name: Helen Ibibom
+  - name: Taylor Laymon
     role: Undergraduate Researcher
-    since: "2026"
-    initials: HI
-    photo: helen-ibibom.jpg
+    since: "2024"
+    initials: TL
+    photo: taylor-laymon.jpg
     bio: >-
-      Junior in Engineering Technology (Manufacturing) at ETSU. Developing a
-      systematic approach to optimizing 3D printing with polypropylene.
-      Background in Mechanical Engineering, with experience in CNC machining,
-      fabrication, and process improvement.
+      Biomedical Engineering Technology major at ETSU. Building an
+      open-hardware bioreactor for low-resource settings from commercially
+      sourceable parts. Previous research internships at UT, ORNL, and
+      Novartis. SGA Executive Vice President and Global Brigades volunteer.
+
+  - name: Austin Robichaud
+    role: Graduate Research Assistant
+    since: "2023"
+    initials: AR
+    photo:
+    bio: ""
 
 # -------------------------------------------------------------------------
 # Lab alumni — rendered on /lamb/ under "Lab alumni". Leave the list empty
