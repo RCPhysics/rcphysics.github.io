@@ -81,7 +81,7 @@
           <div class="avatar">
             {% if m.photo %}
               <img src="/assets/images/members/{{ m.photo }}" alt="{{ m.name }}"
-                   style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+                   style="position:absolute; inset:0; z-index:1; width:100%; height:100%; object-fit:cover;">
             {% else %}
               {{ m.initials }}
             {% endif %}
@@ -109,8 +109,17 @@
       <div class="member-grid">
         {% for a in members.alumni %}
           <div class="member-card">
+            <div class="avatar">
+              {% if a.photo %}
+                <img src="/assets/images/members/{{ a.photo }}" alt="{{ a.name }}"
+                     style="position:absolute; inset:0; z-index:1; width:100%; height:100%; object-fit:cover;">
+              {% else %}
+                {{ a.initials }}
+              {% endif %}
+            </div>
             <div class="role">{{ a.role }}</div>
             <h3 class="name">{{ a.name }}</h3>
+            {% if a.bio %}<p class="blurb">{{ a.bio }}</p>{% endif %}
             {% if a.now %}<p class="blurb">Now: {{ a.now }}</p>{% endif %}
           </div>
         {% endfor %}

@@ -38,9 +38,17 @@ items:
     photo:
     bio: ""
 
+# -------------------------------------------------------------------------
+# Lab alumni — rendered on /lamb/ under "Lab alumni", most recent first.
+# An empty list shows the "will be listed here" placeholder. To add an alum,
+# copy a block and fill it in:
+#   role — their role and years in the lab (e.g. "Graduate Student · 2021–2024")
+#   now  — where they are now (optional)
+#   photo, bio, initials — same as for current members (all optional)
+# -------------------------------------------------------------------------
+alumni:
   - name: Emma Marie Wilson
-    role: Undergraduate Researcher · Lab Manager
-    since: "2026"
+    role: Undergraduate Researcher · Lab Manager · 2026
     initials: EW
     photo: emma-wilson.jpg
     bio: >-
@@ -50,31 +58,21 @@ items:
       healthcare and agriculture.
 
   - name: Taylor Laymon
-    role: Undergraduate Researcher
-    since: "2024"
+    role: Undergraduate Researcher · 2024–2026
     initials: TL
     photo: taylor-laymon.jpg
     bio: >-
-      Biomedical Engineering Technology major at ETSU. Building an
-      open-hardware bioreactor for low-resource settings from commercially
-      sourceable parts. Previous research internships at UT, ORNL, and
-      Novartis. SGA Executive Vice President and Global Brigades volunteer.
+      Biomedical Engineering Technology major at ETSU. Built an open-hardware
+      bioreactor for low-resource settings from commercially sourceable
+      parts. Research internships at UT, ORNL, and Novartis. SGA Executive
+      Vice President and Global Brigades volunteer.
 
   - name: Austin Robichaud
-    role: Graduate Research Assistant
-    since: "2023"
+    role: Graduate Research Assistant · 2023–2025
     initials: AR
     photo:
     bio: ""
 
-# -------------------------------------------------------------------------
-# Lab alumni — rendered on /lamb/ under "Lab alumni". Leave the list empty
-# (as below) to show the "will be listed here" placeholder. To add an alum,
-# uncomment a block and fill it in:
-#   role — their role and years in the lab (e.g. "Graduate Student · 2021–2024")
-#   now  — where they are now (optional)
-# -------------------------------------------------------------------------
-alumni: []
   # - name: First Last
   #   role: Graduate Student · 2021–2024
   #   now: PhD student, University of Somewhere
